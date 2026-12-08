@@ -1,12 +1,12 @@
 {
-  "vix_latest": 21.67,
-  "vix_prev": 18.46,
-  "fear_greed": 32.0,
+  "vix_latest": 23.26,
+  "vix_prev": 21.67,
+  "fear_greed": 30.2,
   "aaii_bull": 42.7,
   "aaii_neutral": 22.6,
   "aaii_bear": 34.7,
   "aaii_spread": 8.0,
-  "put_call_ratio": 1.33,
+  "put_call_ratio": 1.22,
   "equity_flows_4w": null,
   "naaim_exposure": null,
   "money_market_aum_latest": 3.04,
@@ -20,24 +20,24 @@
   "yield_curve_spread": 0.22,
   "real_yield_10y_latest": 2.9,
   "real_yield_10y_prev": 2.95,
-  "breakeven_10y_latest": 2.11,
-  "breakeven_10y_prev": 2.13,
-  "ig_spread_latest": 0.94,
-  "hy_spread_latest": 3.55,
-  "ig_spread_prev": 0.93,
-  "hy_spread_prev": 3.48,
-  "sp500_latest": 7222.54,
-  "sp500_chg_pct": -1.02,
-  "dxy_latest": 104.669,
-  "dxy_chg_pct": -0.22,
-  "gold_latest": 3803.1001,
-  "wti_latest": 81.29,
-  "wti_chg_pct": -2.24,
-  "btc_latest": 47596.9805,
-  "btc_chg_pct": 2.56,
+  "breakeven_10y_latest": 2.12,
+  "breakeven_10y_prev": 2.11,
+  "ig_spread_latest": 0.96,
+  "hy_spread_latest": 3.63,
+  "ig_spread_prev": 0.94,
+  "hy_spread_prev": 3.55,
+  "sp500_latest": 7261.52,
+  "sp500_chg_pct": 0.54,
+  "dxy_latest": 104.732,
+  "dxy_chg_pct": 0.09,
+  "gold_latest": 3788.3,
+  "wti_latest": 82.0,
+  "wti_chg_pct": 0.5,
+  "btc_latest": 47780.6211,
+  "btc_chg_pct": 0.8,
   "copper_gold_ratio": 0.0015,
-  "sp500_fwd_pe": 21.9,
-  "equity_risk_premium": 1.67,
+  "sp500_fwd_pe": 22.0,
+  "equity_risk_premium": 1.65,
   "gdp_qoq_latest": 4.3,
   "gdp_qoq_prev": 2.2,
   "core_pce_latest": 3.26,
@@ -9213,6 +9213,10 @@
       {
         "date": "2026-12-04",
         "value": 3.55
+      },
+      {
+        "date": "2026-12-07",
+        "value": 3.63
       }
     ],
     "ig": [
@@ -11295,6 +11299,10 @@
       {
         "date": "2026-12-04",
         "value": 0.94
+      },
+      {
+        "date": "2026-12-07",
+        "value": 0.96
       }
     ],
     "be10": [
@@ -13285,12 +13293,16 @@
       {
         "date": "2026-12-04",
         "value": 2.11
+      },
+      {
+        "date": "2026-12-07",
+        "value": 2.12
       }
     ]
   },
   "global": {
     "ecb_rate": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "value": 2.5
     },
     "boe_rate": null,
@@ -13299,14 +13311,14 @@
     "uk_cpi": null
   },
   "cycle": {
-    "growth": -0.167,
-    "inflation": 0.072,
+    "growth": -0.171,
+    "inflation": 0.073,
     "quadrant": "stagflation",
     "confidence": 11
   },
   "cycle_1y_ago": {
     "growth": -0.2,
-    "inflation": 0.11,
+    "inflation": 0.107,
     "quadrant": "stagflation"
   },
   "cycle_2y_ago": {
@@ -13314,6 +13326,6 @@
     "inflation": 0.108,
     "quadrant": "stagflation"
   },
-  "last_updated": "2026-12-07T21:33:05.231976Z",
+  "last_updated": "2026-12-08T20:07:33.926663Z",
   "data_note": "Live data from FRED API and Yahoo Finance. Some metrics (ISM, AAII, Put/Call, NAAIM, margin debt) are pending scraper implementation and fall back to hardcoded demo values."
 }
