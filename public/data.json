@@ -1,12 +1,12 @@
 {
   "vix_latest": 14.82,
   "vix_prev": 15.68,
-  "fear_greed": 54.3,
+  "fear_greed": 52.1,
   "aaii_bull": 41.5,
   "aaii_neutral": 25.4,
   "aaii_bear": 33.2,
   "aaii_spread": 8.3,
-  "put_call_ratio": 0.57,
+  "put_call_ratio": 0.91,
   "equity_flows_4w": null,
   "naaim_exposure": null,
   "money_market_aum_latest": 3.04,
@@ -23,21 +23,21 @@
   "breakeven_10y_latest": 2.17,
   "breakeven_10y_prev": 2.17,
   "ig_spread_latest": 0.96,
-  "hy_spread_latest": 3.55,
-  "ig_spread_prev": 0.97,
-  "hy_spread_prev": 3.58,
-  "sp500_latest": 7430.9302,
-  "sp500_chg_pct": 0.71,
-  "dxy_latest": 106.06,
-  "dxy_chg_pct": -0.29,
-  "gold_latest": 3646.7,
-  "wti_latest": 80.93,
-  "wti_chg_pct": -0.44,
-  "btc_latest": 49282.4883,
-  "btc_chg_pct": 0.19,
+  "hy_spread_latest": 3.53,
+  "ig_spread_prev": 0.96,
+  "hy_spread_prev": 3.55,
+  "sp500_latest": 7416.2998,
+  "sp500_chg_pct": -0.2,
+  "dxy_latest": 106.47,
+  "dxy_chg_pct": 0.39,
+  "gold_latest": 3598.7,
+  "wti_latest": 79.96,
+  "wti_chg_pct": -1.2,
+  "btc_latest": 48477.1484,
+  "btc_chg_pct": -1.54,
   "copper_gold_ratio": 0.0015,
-  "sp500_fwd_pe": 22.5,
-  "equity_risk_premium": 1.58,
+  "sp500_fwd_pe": 22.4,
+  "equity_risk_premium": 1.6,
   "gdp_qoq_latest": 4.3,
   "gdp_qoq_prev": 2.2,
   "core_pce_latest": 3.41,
@@ -1180,14 +1180,6 @@
   },
   "yield_chart": {
     "y2": [
-      {
-        "date": "2024-12-26",
-        "value": 4.3
-      },
-      {
-        "date": "2024-12-27",
-        "value": 4.31
-      },
       {
         "date": "2024-12-30",
         "value": 4.24
@@ -3171,14 +3163,6 @@
     ],
     "y10": [
       {
-        "date": "2024-12-26",
-        "value": 4.58
-      },
-      {
-        "date": "2024-12-27",
-        "value": 4.62
-      },
-      {
         "date": "2024-12-30",
         "value": 4.55
       },
@@ -5161,14 +5145,6 @@
     ],
     "real10": [
       {
-        "date": "2024-12-26",
-        "value": 2.23
-      },
-      {
-        "date": "2024-12-27",
-        "value": 2.28
-      },
-      {
         "date": "2024-12-30",
         "value": 2.24
       },
@@ -7150,14 +7126,6 @@
       }
     ],
     "hy": [
-      {
-        "date": "2024-12-26",
-        "value": 2.86
-      },
-      {
-        "date": "2024-12-27",
-        "value": 2.84
-      },
       {
         "date": "2024-12-30",
         "value": 2.94
@@ -9237,17 +9205,13 @@
       {
         "date": "2026-12-23",
         "value": 3.55
+      },
+      {
+        "date": "2026-12-24",
+        "value": 3.53
       }
     ],
     "ig": [
-      {
-        "date": "2024-12-26",
-        "value": 0.81
-      },
-      {
-        "date": "2024-12-27",
-        "value": 0.81
-      },
       {
         "date": "2024-12-30",
         "value": 0.82
@@ -11327,17 +11291,13 @@
       {
         "date": "2026-12-23",
         "value": 0.96
+      },
+      {
+        "date": "2026-12-24",
+        "value": 0.96
       }
     ],
     "be10": [
-      {
-        "date": "2024-12-26",
-        "value": 2.35
-      },
-      {
-        "date": "2024-12-27",
-        "value": 2.34
-      },
       {
         "date": "2024-12-30",
         "value": 2.31
@@ -13330,7 +13290,7 @@
   },
   "global": {
     "ecb_rate": {
-      "date": "2026-12-23",
+      "date": "2026-12-28",
       "value": 2.75
     },
     "boe_rate": null,
@@ -13339,21 +13299,21 @@
     "uk_cpi": null
   },
   "cycle": {
-    "growth": -0.191,
+    "growth": -0.19,
     "inflation": 0.093,
     "quadrant": "stagflation",
     "confidence": 11
   },
   "cycle_1y_ago": {
-    "growth": -0.191,
-    "inflation": 0.105,
+    "growth": -0.192,
+    "inflation": 0.104,
     "quadrant": "stagflation"
   },
   "cycle_2y_ago": {
-    "growth": -0.209,
-    "inflation": 0.086,
+    "growth": -0.207,
+    "inflation": 0.081,
     "quadrant": "stagflation"
   },
-  "last_updated": "2026-12-25T15:33:03.535343Z",
+  "last_updated": "2026-12-28T18:45:36.049000Z",
   "data_note": "Live data from FRED API and Yahoo Finance. Some metrics (ISM, AAII, Put/Call, NAAIM, margin debt) are pending scraper implementation and fall back to hardcoded demo values."
 }
