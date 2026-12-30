@@ -1,12 +1,12 @@
 {
-  "vix_latest": 15.43,
-  "vix_prev": 14.82,
-  "fear_greed": 50.3,
+  "vix_latest": 15.55,
+  "vix_prev": 15.43,
+  "fear_greed": 46.1,
   "aaii_bull": 41.5,
   "aaii_neutral": 25.4,
   "aaii_bear": 33.2,
   "aaii_spread": 8.3,
-  "put_call_ratio": 1.04,
+  "put_call_ratio": 1.41,
   "equity_flows_4w": null,
   "naaim_exposure": null,
   "money_market_aum_latest": 3.04,
@@ -14,30 +14,30 @@
   "margin_debt": null,
   "yield_2y_latest": 4.85,
   "yield_10y_latest": 5.04,
-  "yield_30y_latest": 5.43,
-  "yield_2y_prev": 4.86,
-  "yield_10y_prev": 5.03,
+  "yield_30y_latest": 5.44,
+  "yield_2y_prev": 4.85,
+  "yield_10y_prev": 5.04,
   "yield_curve_spread": 0.19,
   "real_yield_10y_latest": 2.87,
-  "real_yield_10y_prev": 2.86,
-  "breakeven_10y_latest": 2.17,
+  "real_yield_10y_prev": 2.87,
+  "breakeven_10y_latest": 2.18,
   "breakeven_10y_prev": 2.17,
   "ig_spread_latest": 0.96,
-  "hy_spread_latest": 3.52,
+  "hy_spread_latest": 3.51,
   "ig_spread_prev": 0.96,
-  "hy_spread_prev": 3.53,
-  "sp500_latest": 7396.2998,
-  "sp500_chg_pct": -0.31,
-  "dxy_latest": 106.517,
-  "dxy_chg_pct": 0.11,
-  "gold_latest": 3580.0,
-  "wti_latest": 79.65,
-  "wti_chg_pct": -0.3,
-  "btc_latest": 48074.4883,
-  "btc_chg_pct": -1.82,
-  "copper_gold_ratio": 0.0015,
-  "sp500_fwd_pe": 22.3,
-  "equity_risk_premium": 1.61,
+  "hy_spread_prev": 3.52,
+  "sp500_latest": 7354.7402,
+  "sp500_chg_pct": -0.52,
+  "dxy_latest": 106.857,
+  "dxy_chg_pct": 0.04,
+  "gold_latest": null,
+  "wti_latest": 76.84,
+  "wti_chg_pct": -2.65,
+  "btc_latest": 48743.5117,
+  "btc_chg_pct": 1.48,
+  "copper_gold_ratio": null,
+  "sp500_fwd_pe": 22.2,
+  "equity_risk_premium": 1.63,
   "gdp_qoq_latest": 4.3,
   "gdp_qoq_prev": 2.2,
   "core_pce_latest": 3.41,
@@ -58,10 +58,6 @@
   "ism_services": null,
   "gdp_chart": {
     "consumption": [
-      {
-        "date": "2016-10-01",
-        "value": 13060.1
-      },
       {
         "date": "2017-01-01",
         "value": 13160.5
@@ -221,10 +217,6 @@
     ],
     "investment": [
       {
-        "date": "2016-10-01",
-        "value": 3391.749
-      },
-      {
         "date": "2017-01-01",
         "value": 3382.703
       },
@@ -383,10 +375,6 @@
     ],
     "govt": [
       {
-        "date": "2016-10-01",
-        "value": 3337.245
-      },
-      {
         "date": "2017-01-01",
         "value": 3353.096
       },
@@ -544,10 +532,6 @@
       }
     ],
     "net_exports": [
-      {
-        "date": "2016-10-01",
-        "value": -537.183
-      },
       {
         "date": "2017-01-01",
         "value": -525.099
@@ -3167,6 +3151,10 @@
       {
         "date": "2026-12-24",
         "value": 4.85
+      },
+      {
+        "date": "2026-12-28",
+        "value": 4.85
       }
     ],
     "y10": [
@@ -5157,6 +5145,10 @@
       {
         "date": "2026-12-24",
         "value": 5.04
+      },
+      {
+        "date": "2026-12-28",
+        "value": 5.04
       }
     ],
     "real10": [
@@ -7146,6 +7138,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 2.87
+      },
+      {
+        "date": "2026-12-28",
         "value": 2.87
       }
     ],
@@ -9237,6 +9233,10 @@
       {
         "date": "2026-12-28",
         "value": 3.52
+      },
+      {
+        "date": "2026-12-29",
+        "value": 3.51
       }
     ],
     "ig": [
@@ -11327,6 +11327,10 @@
       {
         "date": "2026-12-28",
         "value": 0.96
+      },
+      {
+        "date": "2026-12-29",
+        "value": 0.96
       }
     ],
     "be10": [
@@ -13321,12 +13325,16 @@
       {
         "date": "2026-12-28",
         "value": 2.17
+      },
+      {
+        "date": "2026-12-29",
+        "value": 2.18
       }
     ]
   },
   "global": {
     "ecb_rate": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "value": 2.75
     },
     "boe_rate": null,
@@ -13335,21 +13343,21 @@
     "uk_cpi": null
   },
   "cycle": {
-    "growth": -0.188,
-    "inflation": 0.093,
+    "growth": -0.106,
+    "inflation": 0.103,
     "quadrant": "stagflation",
-    "confidence": 11
+    "confidence": 12
   },
   "cycle_1y_ago": {
-    "growth": -0.194,
-    "inflation": 0.104,
+    "growth": -0.191,
+    "inflation": 0.106,
     "quadrant": "stagflation"
   },
   "cycle_2y_ago": {
-    "growth": -0.207,
-    "inflation": 0.081,
+    "growth": -0.212,
+    "inflation": 0.082,
     "quadrant": "stagflation"
   },
-  "last_updated": "2026-12-29T16:18:52.913987Z",
+  "last_updated": "2026-12-30T16:19:10.320693Z",
   "data_note": "Live data from FRED API and Yahoo Finance. Some metrics (ISM, AAII, Put/Call, NAAIM, margin debt) are pending scraper implementation and fall back to hardcoded demo values."
 }
