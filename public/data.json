@@ -1,43 +1,43 @@
 {
-  "vix_latest": 15.55,
-  "vix_prev": 15.43,
-  "fear_greed": 46.1,
-  "aaii_bull": 41.5,
-  "aaii_neutral": 25.4,
-  "aaii_bear": 33.2,
-  "aaii_spread": 8.3,
-  "put_call_ratio": 1.41,
+  "vix_latest": 16.82,
+  "vix_prev": 15.55,
+  "fear_greed": 40.1,
+  "aaii_bull": 38.7,
+  "aaii_neutral": 28.5,
+  "aaii_bear": 32.8,
+  "aaii_spread": 5.9,
+  "put_call_ratio": 2.12,
   "equity_flows_4w": null,
   "naaim_exposure": null,
   "money_market_aum_latest": 3.04,
   "money_market_aum_prev": 3.04,
   "margin_debt": null,
   "yield_2y_latest": 4.85,
-  "yield_10y_latest": 5.04,
-  "yield_30y_latest": 5.44,
+  "yield_10y_latest": 5.07,
+  "yield_30y_latest": 5.46,
   "yield_2y_prev": 4.85,
   "yield_10y_prev": 5.04,
-  "yield_curve_spread": 0.19,
-  "real_yield_10y_latest": 2.87,
+  "yield_curve_spread": 0.22,
+  "real_yield_10y_latest": 2.89,
   "real_yield_10y_prev": 2.87,
-  "breakeven_10y_latest": 2.18,
-  "breakeven_10y_prev": 2.17,
+  "breakeven_10y_latest": 2.16,
+  "breakeven_10y_prev": 2.18,
   "ig_spread_latest": 0.96,
-  "hy_spread_latest": 3.51,
+  "hy_spread_latest": 3.56,
   "ig_spread_prev": 0.96,
-  "hy_spread_prev": 3.52,
-  "sp500_latest": 7354.7402,
-  "sp500_chg_pct": -0.52,
-  "dxy_latest": 106.857,
-  "dxy_chg_pct": 0.04,
+  "hy_spread_prev": 3.51,
+  "sp500_latest": 7256.6699,
+  "sp500_chg_pct": -1.02,
+  "dxy_latest": 107.218,
+  "dxy_chg_pct": 0.2,
   "gold_latest": null,
-  "wti_latest": 76.84,
-  "wti_chg_pct": -2.65,
-  "btc_latest": 48743.5117,
-  "btc_chg_pct": 1.48,
+  "wti_latest": null,
+  "wti_chg_pct": null,
+  "btc_latest": 49504.8281,
+  "btc_chg_pct": -0.87,
   "copper_gold_ratio": null,
-  "sp500_fwd_pe": 22.2,
-  "equity_risk_premium": 1.63,
+  "sp500_fwd_pe": 21.9,
+  "equity_risk_premium": 1.68,
   "gdp_qoq_latest": 4.3,
   "gdp_qoq_prev": 2.2,
   "core_pce_latest": 3.41,
@@ -46,8 +46,8 @@
   "cpi_prev": 4.08,
   "unemployment_latest": 4.0,
   "unemployment_prev": 4.1,
-  "initial_claims_latest": 181000,
-  "initial_claims_prev": 181000,
+  "initial_claims_latest": 188000,
+  "initial_claims_prev": 182000,
   "fed_funds_latest": 4.14,
   "m2_yoy": 6.16,
   "lei_yoy": 0.93,
@@ -1164,10 +1164,6 @@
   },
   "yield_chart": {
     "y2": [
-      {
-        "date": "2024-12-30",
-        "value": 4.24
-      },
       {
         "date": "2024-12-31",
         "value": 4.25
@@ -3155,13 +3151,13 @@
       {
         "date": "2026-12-28",
         "value": 4.85
+      },
+      {
+        "date": "2026-12-29",
+        "value": 4.85
       }
     ],
     "y10": [
-      {
-        "date": "2024-12-30",
-        "value": 4.55
-      },
       {
         "date": "2024-12-31",
         "value": 4.58
@@ -5149,13 +5145,13 @@
       {
         "date": "2026-12-28",
         "value": 5.04
+      },
+      {
+        "date": "2026-12-29",
+        "value": 5.07
       }
     ],
     "real10": [
-      {
-        "date": "2024-12-30",
-        "value": 2.24
-      },
       {
         "date": "2024-12-31",
         "value": 2.24
@@ -7143,13 +7139,13 @@
       {
         "date": "2026-12-28",
         "value": 2.87
+      },
+      {
+        "date": "2026-12-29",
+        "value": 2.89
       }
     ],
     "hy": [
-      {
-        "date": "2024-12-30",
-        "value": 2.94
-      },
       {
         "date": "2024-12-31",
         "value": 2.92
@@ -9237,13 +9233,13 @@
       {
         "date": "2026-12-29",
         "value": 3.51
+      },
+      {
+        "date": "2026-12-30",
+        "value": 3.56
       }
     ],
     "ig": [
-      {
-        "date": "2024-12-30",
-        "value": 0.82
-      },
       {
         "date": "2024-12-31",
         "value": 0.82
@@ -11331,13 +11327,13 @@
       {
         "date": "2026-12-29",
         "value": 0.96
+      },
+      {
+        "date": "2026-12-30",
+        "value": 0.96
       }
     ],
     "be10": [
-      {
-        "date": "2024-12-30",
-        "value": 2.31
-      },
       {
         "date": "2024-12-31",
         "value": 2.34
@@ -13329,6 +13325,10 @@
       {
         "date": "2026-12-29",
         "value": 2.18
+      },
+      {
+        "date": "2026-12-30",
+        "value": 2.16
       }
     ]
   },
@@ -13344,20 +13344,20 @@
   },
   "cycle": {
     "growth": -0.106,
-    "inflation": 0.103,
+    "inflation": 0.101,
     "quadrant": "stagflation",
     "confidence": 12
   },
   "cycle_1y_ago": {
-    "growth": -0.191,
-    "inflation": 0.106,
+    "growth": -0.188,
+    "inflation": 0.104,
     "quadrant": "stagflation"
   },
   "cycle_2y_ago": {
-    "growth": -0.212,
-    "inflation": 0.082,
+    "growth": -0.21,
+    "inflation": 0.085,
     "quadrant": "stagflation"
   },
-  "last_updated": "2026-12-30T16:19:10.320693Z",
+  "last_updated": "2026-12-31T16:06:17.585074Z",
   "data_note": "Live data from FRED API and Yahoo Finance. Some metrics (ISM, AAII, Put/Call, NAAIM, margin debt) are pending scraper implementation and fall back to hardcoded demo values."
 }
